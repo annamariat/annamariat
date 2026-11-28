@@ -1,0 +1,38 @@
+## Привет! Я Анна 👋
+
+Frontend-разработчик из Читы. Пишу на **React** и **TypeScript**, проектирую архитектуру приложений и покрываю код тестами.
+
+- 🎓 Прошла курс «Фулстек-разработчик» в Яндекс Практикуме (2024–2025)
+- ⚖️ Пришла в IT из юриспруденции: внимательно отношусь к деталям, требованиям и документации
+- 🔍 Ищу работу frontend-разработчиком, рассматриваю удалённый формат
+
+### 🛠 Стек
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat&logo=redux&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat&logo=webpack&logoColor=black)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat&logo=storybook&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### 🚀 Проекты
+
+| Проект | О чём | Стек | Ссылки |
+| --- | --- | --- | --- |
+| **Stellar Burgers** | Космическая бургерная: конструктор с drag-and-drop, авторизация, лента заказов | React 19, TypeScript, Redux Toolkit, Jest, Playwright | [Демо](https://annamariat.github.io/stellar-burgers/) · [Код](https://github.com/annamariat/stellar-burgers) |
+| **Blog Customizer** | Панель настройки оформления статьи | React, TypeScript, SCSS, Storybook | [Демо](https://annamariat.github.io/blog-customizer/) · [Код](https://github.com/annamariat/blog-customizer) |
+| **Форма регистрации** | Форма, написанная по готовым тестам: валидация полей, проверка паролей | React, TypeScript, Jest, Playwright | [Код](https://github.com/annamariat/stellar-burgers-registration-form) |
+| **Веб-ларёк** | Интернет-магазин с ООП-архитектурой, UML-схемами и документацией | TypeScript, Webpack, SCSS | [Демо](https://annamariat.github.io/web-larek-frontend/) · [Код](https://github.com/annamariat/web-larek-frontend) |
+| **Mesto** | Интерактивная страница с карточками мест | JavaScript, HTML, CSS | [Демо](https://annamariat.github.io/mesto-project-ff/) · [Код](https://github.com/annamariat/mesto-project-ff) |
+
+### 📫 Связаться со мной
+
+- Почта: [Leravalera71288@yandex.ru](mailto:Leravalera71288@yandex.ru)
