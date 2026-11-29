@@ -28,6 +28,7 @@ Frontend-разработчик из Читы. Пишу на **React** и **Type
 | Проект | О чём | Стек | Ссылки |
 | --- | --- | --- | --- |
 | **Stellar Burgers** | Космическая бургерная: конструктор с drag-and-drop, авторизация, лента заказов | React 19, TypeScript, Redux Toolkit, Jest, Playwright | [Демо](https://annamariat.github.io/stellar-burgers/) · [Код](https://github.com/annamariat/stellar-burgers) |
+| **React Animated Modal** | Моя open-source библиотека модальных окон: 4 анимации, ловушка фокуса, вложенные окна, 25 тестов | React, TypeScript, Vite library mode, Jest | [Демо](https://annamariat.github.io/react-animated-modal/) · [Код](https://github.com/annamariat/react-animated-modal) |
 | **Blog Customizer** | Панель настройки оформления статьи | React, TypeScript, SCSS, Storybook | [Демо](https://annamariat.github.io/blog-customizer/) · [Код](https://github.com/annamariat/blog-customizer) |
 | **Форма регистрации** | Форма, написанная по готовым тестам: валидация полей, проверка паролей | React, TypeScript, Jest, Playwright | [Код](https://github.com/annamariat/stellar-burgers-registration-form) |
 | **Веб-ларёк** | Интернет-магазин с ООП-архитектурой, UML-схемами и документацией | TypeScript, Webpack, SCSS | [Демо](https://annamariat.github.io/web-larek-frontend/) · [Код](https://github.com/annamariat/web-larek-frontend) |
