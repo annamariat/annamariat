@@ -33,6 +33,12 @@ Frontend-разработчик из Читы. Пишу на **React** и **Type
 | **Веб-ларёк** | Интернет-магазин с ООП-архитектурой, UML-схемами и документацией | TypeScript, Webpack, SCSS | [Демо](https://annamariat.github.io/web-larek-frontend/) · [Код](https://github.com/annamariat/web-larek-frontend) |
 | **Mesto** | Интерактивная страница с карточками мест | JavaScript, HTML, CSS | [Демо](https://annamariat.github.io/mesto-project-ff/) · [Код](https://github.com/annamariat/mesto-project-ff) |
 
+### 🥋 Codewars
+
+[![Codewars](https://www.codewars.com/users/annamariat/badges/large)](https://www.codewars.com/users/annamariat)
+
+Регулярно решаю задачи на JavaScript: работа со строками и массивами, `map` / `filter` / `reduce`, сортировка.
+
 ### 📫 Связаться со мной
 
 - Почта: [Leravalera71288@yandex.ru](mailto:Leravalera71288@yandex.ru)
