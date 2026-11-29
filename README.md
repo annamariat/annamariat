@@ -13,12 +13,15 @@ Frontend-разработчик из Читы. Пишу на **React** и **Type
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat&logo=redux&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js_3-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
+![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=flat&logo=pinia&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat&logo=webpack&logoColor=black)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
 ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat&logo=storybook&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
@@ -29,6 +32,7 @@ Frontend-разработчик из Читы. Пишу на **React** и **Type
 | --- | --- | --- | --- |
 | **Stellar Burgers** | Космическая бургерная: конструктор с drag-and-drop, авторизация, лента заказов | React 19, TypeScript, Redux Toolkit, Jest, Playwright | [Демо](https://annamariat.github.io/stellar-burgers/) · [Код](https://github.com/annamariat/stellar-burgers) |
 | **React Animated Modal** | Моя open-source библиотека модальных окон: 4 анимации, ловушка фокуса, вложенные окна, 25 тестов | React, TypeScript, Vite library mode, Jest | [Демо](https://annamariat.github.io/react-animated-modal/) · [Код](https://github.com/annamariat/react-animated-modal) |
+| **Vue Burger** | Конструктор бургера на Vue: drag-and-drop, анимации TransitionGroup, модалка через вложенный маршрут, 35 тестов | Vue 3, TypeScript, Pinia, Vue Router, Vitest | [Демо](https://annamariat.github.io/vue-burger-constructor/) · [Код](https://github.com/annamariat/vue-burger-constructor) |
 | **Blog Customizer** | Панель настройки оформления статьи | React, TypeScript, SCSS, Storybook | [Демо](https://annamariat.github.io/blog-customizer/) · [Код](https://github.com/annamariat/blog-customizer) |
 | **Форма регистрации** | Форма, написанная по готовым тестам: валидация полей, проверка паролей | React, TypeScript, Jest, Playwright | [Код](https://github.com/annamariat/stellar-burgers-registration-form) |
 | **Веб-ларёк** | Интернет-магазин с ООП-архитектурой, UML-схемами и документацией | TypeScript, Webpack, SCSS | [Демо](https://annamariat.github.io/web-larek-frontend/) · [Код](https://github.com/annamariat/web-larek-frontend) |
