@@ -1,6 +1,6 @@
 ## Привет! Я Анна 👋
 
-Фулстек-разработчик из Читы. Основной стек — **React** и **TypeScript**, на сервере — **Node.js**. Также пишу на **Vue 3**. Проектирую архитектуру приложений и покрываю код тестами.
+Фулстек-разработчик из Читы. Основной стек — **React** и **TypeScript**, на сервере — **Node.js** и **Nest.js**. Также пишу на **Vue 3**. Проектирую архитектуру приложений, покрываю код тестами, упаковываю проекты в Docker и проверяю их безопасность.
 
 - 🎓 Прошла курс «Фулстек-разработчик» в Яндекс Практикуме (2024–2025)
 - ⚖️ Пришла в IT из юриспруденции: внимательно отношусь к деталям, требованиям и документации
@@ -19,6 +19,11 @@
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat&logo=typeorm&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white)
@@ -29,11 +34,15 @@
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
 ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat&logo=storybook&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 ### 🚀 Проекты
 
 | Проект | О чём | Стек | Ссылки |
 | --- | --- | --- | --- |
+| **FILM!** | Бронирование билетов в кино. Бэкенд мой: Nest.js, переход с MongoDB на PostgreSQL, бронирование в транзакции, логгеры, Docker и nginx, сборка образов в GitHub Actions | Nest.js, TypeScript, PostgreSQL, TypeORM, Docker, Jest | [Демо](https://film-react-nest-co5t.onrender.com) · [Код](https://github.com/annamariat/film-react-nest) |
+| **Когда я вырасту** | Блог для начинающих IT-специалистов: Markdown-редактор, приглашения, премодерация статей, админка, 43 автотеста | React, Redux Toolkit, Node.js, Express, MongoDB, JWT | [Демо](https://kogda-vyrastu.onrender.com) · [Код](https://github.com/annamariat/kogda-vyrastu) |
+| **Плохой сервер** | Аудит безопасности интернет-магазина: закрыла 10 видов уязвимостей — XSS, CSRF, NoSQL-инъекции, DDoS и другие | Express, TypeScript, MongoDB, Docker, helmet | [Код](https://github.com/annamariat/bad-server) |
 | **Stellar Burgers** | Космическая бургерная: конструктор с drag-and-drop, авторизация, лента заказов | React 19, TypeScript, Redux Toolkit, Jest, Playwright | [Демо](https://annamariat.github.io/stellar-burgers/) · [Код](https://github.com/annamariat/stellar-burgers) |
 | **Web-ларёк: бэкенд** | REST API магазина: заказы с проверкой на сервере, JWT с refresh-токеном в httpOnly-куке, админка, загрузка картинок | Node.js, Express, TypeScript, MongoDB, JWT, multer | [Код](https://github.com/annamariat/web-larek-express/tree/review-admin) |
 | **React Animated Modal** | Моя open-source библиотека модальных окон: 4 анимации, ловушка фокуса, вложенные окна, 25 тестов | React, TypeScript, Vite library mode, Jest | [Демо](https://annamariat.github.io/react-animated-modal/) · [Код](https://github.com/annamariat/react-animated-modal) |
